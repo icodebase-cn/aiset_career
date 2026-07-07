@@ -1,0 +1,46 @@
+# 个人简历（含真实信息，不推到公开仓库）
+周静儿-*.html
+周静儿-*.pdf
+*-周静儿-*.docx
+中文简历-周静儿-*.docx
+
+# 系统文件
+.DS_Store
+*.DS_Store
+
+# Claude Code 本地配置
+/.claude/
+
+# Playwright 缓存
+.playwright-mcp/
+
+# 岗位搜索结果（含个人信息）
+岗位搜索结果_*.xlsx
+.~岗位搜索结果_*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# 比赛材料（本地资料，不进公开仓库）
+智联AI创新大赛/
+docs/PPT-Prompt-生成HTML幻灯片.md
+
+# Session 交接文档（本地工作文件）
+HANDOVER.md
+
+# 测试输出（拟真个人数据，不进公开仓库）
+test-output/
+output/
+
+# 本地爬虫脚本和教程（不进公开仓库）
+scripts/boss_api_crawler.py
+scripts/小红书爬虫教程.md
+chrome_data/
+
+# Word 模板（暂无填充功能，不进仓库）
+templates/word/cn-免费简历模板下载.docx
+templates/word/cn-医学人才专属简历模板.docx
+templates/word/cn-应聘岗位行政人事总监简历模板.docx
+templates/word/cn-机械工程师简历模板.docx
